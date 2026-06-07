@@ -1,0 +1,6 @@
+{
+  "name": "Duelo Arcade 2P",
+  "description": "Una colección de emocionantes minijuegos de 2 jugadores para compartir la pantalla en el mismo dispositivo, con controles rápidos e intuitivos en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
